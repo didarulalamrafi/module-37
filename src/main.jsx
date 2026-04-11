@@ -55,9 +55,9 @@ const route = createBrowserRouter([
         Component: Posts,
       },
       {
-        path: "post/:postId",
+        path: "posts/:postId",
         loader: ({ params }) =>
-          fetch(`https://jsonplaceholder.typicode.com/posts/${params.postid}`),
+          fetch(`https://jsonplaceholder.typicode.com/posts/${params.postId}`),
         Component: PostDetails,
       },
     ],

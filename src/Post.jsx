@@ -7,7 +7,7 @@ const Post = ({ post }) => {
     <div className="user-card">
       <h1>{title}</h1>
       <p>{body}</p>
-      <Link to={`/post/${id}`}>
+      <Link to={`/posts/${id}`}>
         <button>Show More</button>
       </Link>
     </div>
