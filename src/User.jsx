@@ -1,7 +1,8 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router";
 
 const User = ({ user }) => {
+  const [showInfo, setshowInfo] = useState(false);
   //   console.log(user);
   const { id, name, username, address, email, phone } = user;
   return (
@@ -13,6 +14,9 @@ const User = ({ user }) => {
       <p>{phone}</p>
       <p>{address.city}</p>
       <Link to={`/user/${id}`}>Show Details</Link>
+      <button onClick={() => setshowInfo(!showInfo)}>
+        {showInfo ? "Hide info" : "show info"}
+      </button>
     </div>
   );
 };
